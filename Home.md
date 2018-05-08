@@ -10,7 +10,7 @@ It consists of multiple components:
 * [SiardGui](https://github.com/sfa-siard/SiardGui) is the graphical User Interface of SIARD Suite
 * [SiardCmd](https://github.com/sfa-siard/SiardCmd) is the command line tool of SIARD Suite
 * [SiardApi](https://github.com/sfa-siard/SiardApi) is a Java API for reading an writing files in the SIARD Format 2.1. It might be useful if you develop a software that needs to read/edit SIARD files.
-* various JDBC-interfaces for diffrent databases
+* various JDBC-interfaces for different databases
 * other shared utilities used within the software tools meantioned above.
 
 ## Documentation
