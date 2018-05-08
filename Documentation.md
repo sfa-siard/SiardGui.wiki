@@ -10,6 +10,6 @@ This includes, but is not necesserily limited to
 
 # Documentation about SIARD Format
 
-The specification for SIARD Format version 2.1 can be found [here](https://kost-ceco.ch/cms/index.php?siard_de)
+The specification for SIARD Format version 2.1 can be found [here](https://kost-ceco.ch/cms/index.php?siard_de).
 
 Project [SiardApi](https://github.com/sfa-siard/SiardApi) includes the specification for SIARD Format 2.1 in `/doc/specifications`.
